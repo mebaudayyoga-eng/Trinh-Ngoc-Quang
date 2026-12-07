@@ -13,12 +13,14 @@
   --hero1:#e3f1ec; --hero2:#fde9ee;
   --bg:#f6f8f7; --surface:#ffffff; --ink:#1f2d2b; --muted:#5f716e; --line:#dfe7e5;
   --accent:#2e6b63; --accent-ink:#ffffff; --shopee:#ee4d2d;
-  --g1:#fde6ee; --g1i:#a3365b;
-  --g2:#e0eeff; --g2i:#24569a;
-  --g3:#fff4cf; --g3i:#8a6410;
-  --g4:#ece6ff; --g4i:#5a3fa3;
-  --g5:#dcf5e7; --g5i:#1f7a4a;
-  --g6:#ffe9db; --g6i:#a24d17;
+  --g1:#ffd3e6; --g1i:#d6246e;
+  --g2:#cde8ff; --g2i:#1170cc;
+  --g3:#e3d6ff; --g3i:#7438dd;
+  --g4:#fff0a0; --g4i:#b87600;
+  --g5:#ffd8b5; --g5i:#e05d00;
+  --g6:#d8f4a0; --g6i:#4b9400;
+  --g7:#ead4c0; --g7i:#8a5530;
+  --g8:#c2f0ec; --g8i:#0a8f89;
   --display:'Baloo 2','Be Vietnam Pro',system-ui,sans-serif;
   --body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
@@ -27,16 +29,28 @@
     color-scheme:dark; --hero1:#1a3a35; --hero2:#3a2430;
     --bg:#121a19; --surface:#1b2625; --ink:#e8f0ee; --muted:#9fb3af; --line:#2d3b39;
     --accent:#6fc4b6; --accent-ink:#0f1b19;
-    --g1:#4a2433; --g1i:#ffb3cb; --g2:#1f3350; --g2i:#a8cdff; --g3:#4a3d14; --g3i:#ffe08a;
-    --g4:#33295a; --g4i:#cbbcff; --g5:#173a29; --g5i:#8ee0b4; --g6:#4a2e1b; --g6i:#ffc49c;
+    --g1:#622541; --g1i:#efacc8;
+    --g2:#174264; --g2i:#a5c9ec;
+    --g3:#3d2d6b; --g3i:#cab3f2;
+    --g4:#574417; --g4i:#e4cb9e;
+    --g5:#663b17; --g5i:#f3c19e;
+    --g6:#2d5017; --g6i:#bbd69e;
+    --g7:#453829; --g7i:#d3beb0;
+    --g8:#154e4b; --g8i:#a2d4d2;
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark; --hero1:#1a3a35; --hero2:#3a2430;
   --bg:#121a19; --surface:#1b2625; --ink:#e8f0ee; --muted:#9fb3af; --line:#2d3b39;
   --accent:#6fc4b6; --accent-ink:#0f1b19;
-  --g1:#4a2433; --g1i:#ffb3cb; --g2:#1f3350; --g2i:#a8cdff; --g3:#4a3d14; --g3i:#ffe08a;
-  --g4:#33295a; --g4i:#cbbcff; --g5:#173a29; --g5i:#8ee0b4; --g6:#4a2e1b; --g6i:#ffc49c;
+  --g1:#622541; --g1i:#efacc8;
+    --g2:#174264; --g2i:#a5c9ec;
+    --g3:#3d2d6b; --g3i:#cab3f2;
+    --g4:#574417; --g4i:#e4cb9e;
+    --g5:#663b17; --g5i:#f3c19e;
+    --g6:#2d5017; --g6i:#bbd69e;
+    --g7:#453829; --g7i:#d3beb0;
+    --g8:#154e4b; --g8i:#a2d4d2;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -68,6 +82,7 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
 .item{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:12px 16px;border-top:1px solid var(--line);align-items:center}
 .item input{width:20px;height:20px;accent-color:var(--accent);margin:0}
 .name{font-weight:500}
+.em{font-size:20px;margin-right:2px}
 .qty{color:var(--muted);font-size:13px}
 .links{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .buy{display:inline-block;background:var(--shopee);color:#fff;text-decoration:none;font-weight:600;font-size:13px;padding:6px 12px;border-radius:8px;white-space:nowrap}
@@ -87,15 +102,15 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
   <header class="hero">
     <p class="eyebrow">Kênh Mẹ Bầu dạy yoga</p>
     <h1>Danh sách đồ sơ sinh cho bé</h1>
-    <p class="sub">67 món mẹ nên chuẩn bị trước khi bé chào đời, chia thành 6 nhóm để mẹ dễ mua sắm từng đợt. Bấm nút cam để mở thẳng sản phẩm trên Shopee, tích ô vuông khi mẹ đã mua xong.</p>
+    <p class="sub">68 món mẹ nên chuẩn bị trước khi bé chào đời, chia thành 8 nhóm để mẹ dễ mua sắm từng đợt. Bấm nút cam để mở thẳng sản phẩm trên Shopee, tích ô vuông khi mẹ đã mua xong.</p>
     <ul class="facts">
-      <li><b>6</b> nhóm đồ</li>
-      <li><b>67</b> món</li>
+      <li><b>8</b> nhóm đồ</li>
+      <li><b>68</b> món</li>
       <li><b>1 chạm</b> mở Shopee</li>
     </ul>
   </header>
   <div class="bar">
-    <div class="progress"><div class="track" role="progressbar" aria-label="Tiến độ đã mua" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pb"><div class="fill" id="fill"></div></div><div class="count" id="count">0/67 đã mua</div></div>
+    <div class="progress"><div class="track" role="progressbar" aria-label="Tiến độ đã mua" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pb"><div class="fill" id="fill"></div></div><div class="count" id="count">0/68 đã mua</div></div>
     <div class="tools">
       <input class="search" id="q" type="search" placeholder="Tìm sản phẩm, ví dụ: bình sữa" aria-label="Tìm sản phẩm">
       <div class="chips" id="chips"></div>
@@ -108,79 +123,82 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
 <script>
 var S='https://s.shopee.vn/';
 var DATA=[
-{g:'Quần áo bé',c:1,items:[
-['Quần áo sơ sinh chất peptit - Size Newborn','3-4 bộ',['7fbxK7ykvo','6An9XR7O6M','gSCzTjvt4']],
-['Quần áo sơ sinh chất peptit - Size 0-3','4-5 bộ',['4qHlxTlmP2','6L6ZjnUlrn','9AQl7Fwszn','9fN1iLHcEp']],
-['Quấn chũn/Nhộng chũn size 0-3','1 cái',['9V3bWMwIE7','9pgRustsBX']],
-['Ủ choàng','1 cái',['40ifZMhAKu','qldmqO3Y3']],
-['Set mũ, bao tay, bao chân','2 set',['AKciW6DqY4']],
-['Yếm','3-4 cái',['qldCfR4IW']]]},
-{g:'Chăn - Khăn - Gối',c:2,items:[
-['Khăn sữa sợi tre','20-25 chiếc',['9KkBIUjWIi']],
-['Khăn tắm sợi tre hoặc muslin','4-6 chiếc',['AUw8h8abEF']],
-['Gối xô muslin','3-4 cái',['30q7mg0Ph7']],
-['Gối chặn','1 bộ',['6L6ZkrvwEo']],
-['Gối chống trào','1 cái',['8AYEhKxM9c']],
-['Chăn cho bé','2 cái (1 dày, 1 mỏng)',['1LhuOfqXCl','6fjQkYOuxt']],
-['Chiếu mây cho bé nằm (mùa hè)','1 cái',['9V3bWo25kK']],
-['Tấm lót chống thấm Polyeste dùng thay tã bỉm','2 cái',['W8moBHTVs']],
-['Tấm lót chống thấm cho con nằm','2 cái',['9zzs7gg67D']],
-['Khăn choàng che cho con bú','1 cái',['3VmON4UkGl']]]},
-{g:'Sữa',c:3,items:[
-['Sữa công thức (lon nhỏ/sữa thanh)','',['gSDo12o9W','60Tjxmytnf']],
-['Thìa đút sữa báo nóng','1 cái',['7pvO9ChycR']],
-['Bình sữa','2 cái',['8pnvLA1XBR','qldoUQiJC']],
-['Bình trữ sữa','2-3 cái',['4B25mehBlF']],
-['Túi trữ sữa','10-20 túi',['9V3c8WHh7u']],
-['Áo hút sữa','2 cái',['1LhuPo2Kxm']],
-['Miếng lót thấm sữa','1 hộp/bịch',['6q2qy6WVBD']],
-['Cốc hứng sữa','1 bộ',['gSDcumuBp']],
-['Cọ rửa bình sữa','1 cái',['6AnABCeR1v']],
-['Nước rửa bình','1 chai',['4VewCCMxX7']],
-['Thay rổ cọ bình','1 bộ',['80EoMhmiWA']],
-['Khay úp bình sữa','1 bộ',['3g5pDHXk6k']]]},
-{g:'Máy móc',c:4,items:[
-['Máy hút sữa','1 máy',['1gKkoMArfX']],
-['Ấm đun nước pha sữa','',['8fUVFzuwk9']],
-['Máy hâm sữa','',['2Vtrul2neh']],
-['Máy tiệt trùng','',['4B25tugyAc']],
-['Máy rửa bình sữa','',['40ifhkqxgA']],
-['Máy làm ấm khăn ướt','',['4qHmhTa8sC']],
-['Máy hút mũi','1 cái',['40ifjmFC71']],
-['Nhiệt kế ẩm (đo nhiệt độ phòng)','1 cái',['2LaRnqQySv']],
-['Nhiệt kế điện tử cho bé','1 cái',['3VmP7io6py']],
-['Nhiệt kế đo nước và sữa','1 cái',['qldwuv0rO']]]},
-{g:'Đồ vệ sinh - chăm sóc bé',c:5,items:[
-['Bỉm size Newborn','2 bịch',['2VtrnA7Vyl']],
-['Khăn ướt','10-12 gói',['907LVUX3Uu']],
-['Khăn khô đa năng','3-5 bịch',['80EoJXzcUb']],
-['Dung dịch thay tã bỉm cho bé sơ sinh','1 chai',['1BOULKzPpD']],
-['Kem hăm Bepanthen - Ngừa hăm','',['6VQ0l8BbTZ']],
-['Kem hăm Bepanthen - Trị hăm','',['9AQlw2rQK3']],
-['Kem dưỡng ẩm da cho bé','1 tuýp',['3g5pJhDYYR']],
-['Dầu massage cho bé','1 chai',['6L6aUhNnw4']],
-['Sữa tắm Celtaphil','1 chai',['3VmPBixvIv']],
-['Nước tắm thảo dược cho bé sơ sinh','1 chai',['7pvOHXN5Pc']],
-['Sáp giữ ấm (dùng khi bé sinh mùa đông)','1 hộp',['1qeB8XNBqk']],
-['Nước muối sinh lý cho bé','1 hộp',['5LE3IaG3Tk']],
-['Vitamin D3K2','1 lọ',['907LfIcAcL']],
-['Bấm móng tay cho bé','1 bộ',['60Tk6RjCIo']],
-['Gạc rơ lưỡi','1 hộp',['7VIXtFhqMT']],
-['Tăm bông','5 hộp',['4LLVMd849P']],
-['Chậu phi thuyền tắm bé','1 cái',['4qHmidjy4a']],
-['Chậu tròn tắm tráng size to','1 cái',['3B9YjijAgr']],
-['Chậu rửa mặt','1 cái',['9zzssLLjcy']],
-['Ghế tắm bé sơ sinh','1 cái',['40ifjLUdcs']],
-['Ghế ngồi tắm bé','1 cái',['1CWy3i72Q']],
-['Bình xịt khuẩn','1 chai',['4fyMWsOcQq']]]},
-{g:'Đồ lặt vặt',c:6,items:[
-['Túi tỏi','1 túi',['7pvO8vORgO']],
-['Kệ để đồ em bé','1 cái',['1qeBCNSaVh']],
-['Tủ đựng quần áo cho bé','',['80EoTPCSZ8']],
-['Móc treo quần áo','30 cái',['4VewKPq7GL']],
-['Móc kẹp đồ','3 cái',['6L6aVtBVks']],
-['Túi đựng đồ bỉm sữa (dùng khi đưa con đi tiêm)','1 cái',['1LhuYqQI8a']],
-['Thẻ chơi đen trắng','1 bộ',['2qWhZuQzc2']]]}
+{g:"Sữa",c:1,items:[
+["Sữa công thức (lon nhỏ/sữa thanh)","",["gSDo12o9W","60Tjxmytnf"],"🥛"],
+["Thìa đút sữa báo nóng","1 cái",["7pvO9ChycR"],"🥄"],
+["Bình sữa","2 cái",["8pnvLA1XBR","qldoUQiJC"],"🍼"],
+["Bình trữ sữa","2-3 cái",["4B25mehBlF"],"🫙"],
+["Túi trữ sữa","10-20 túi",["9V3c8WHh7u"],"🧊"],
+["Áo hút sữa","2 cái",["1LhuPo2Kxm"],"👚"],
+["Miếng lót thấm sữa","1 hộp/bịch",["6q2qy6WVBD"],"🩹"],
+["Khăn choàng che cho con bú","1 cái",["3VmON4UkGl"],"🧣"],
+["Cốc hứng sữa","1 bộ",["gSDcumuBp"],"🥣"],
+["Cọ rửa bình sữa","1 cái",["6AnABCeR1v"],"🧽"],
+["Nước rửa bình","1 chai",["4VewCCMxX7"],"🧴"],
+["Thay rổ cọ bình","1 bộ",["80EoMhmiWA"],"🧺"],
+["Khay úp bình sữa","1 bộ",["3g5pDHXk6k"],"🍽️"]]},
+{g:"Máy móc",c:2,items:[
+["Máy hút sữa","1 máy",["1gKkoMArfX"],"🤱"],
+["Ấm đun nước pha sữa","1",["8fUVFzuwk9"],"☕"],
+["Máy hâm sữa","1",["2Vtrul2neh"],"♨️"],
+["Máy tiệt trùng","1",["4B25tugyAc"],"🧼"],
+["Máy rửa bình sữa","1",["40ifhkqxgA"],"🫧"],
+["Máy làm ấm khăn ướt","1",["4qHmhTa8sC"],"🧻"],
+["Máy hút mũi","1 cái",["40ifjmFC71"],"👃"],
+["Nhiệt kế ẩm (đo nhiệt độ phòng)","1 cái",["2LaRnqQySv"],"💧"],
+["Nhiệt kế điện tử cho bé","1 cái",["3VmP7io6py"],"🌡️"],
+["Nhiệt kế đo nước và sữa","1 cái",["qldwuv0rO"],"🧪"]]},
+{g:"Quần áo cho bé",c:3,items:[
+["Quần áo sơ sinh chất peptit - Size Newborn","3-4 bộ",["7fbxK7ykvo","6An9XR7O6M","gSCzTjvt4"],"👶"],
+["Quần áo sơ sinh chất peptit - Size 0-3","4-5 bộ",["4qHlxTlmP2","6L6ZjnUlrn","9AQl7Fwszn","9fN1iLHcEp"],"👕"],
+["Quấn chũn/Nhộng chũn size 0-3","1 cái",["9V3bWMwIE7","9pgRustsBX"],"🐣"],
+["Ủ choàng","1 cái",["40ifZMhAKu","qldmqO3Y3"],"🧥"],
+["Set mũ, bao tay, bao chân","2 set",["AKciW6DqY4"],"🧤"],
+["Yếm","3-4 cái",["qldCfR4IW"],"👗"]]},
+{g:"Khăn - Chăn - Gối",c:4,items:[
+["Khăn sữa sợi tre","20-25 chiếc",["9KkBIUjWIi"],"🤍"],
+["Khăn tắm sợi tre hoặc muslin","4-6 chiếc",["AUw8h8abEF"],"🛀"],
+["Gối xô muslin","3-4 cái",["30q7mg0Ph7"],"🛏️"],
+["Gối chặn","1 bộ",["6L6ZkrvwEo"],"🛌"],
+["Gối chống trào","1 cái",["8AYEhKxM9c"],"😴"],
+["Chăn cho bé","2 cái (1 dày 1 mỏng)",["1LhuOfqXCl","6fjQkYOuxt"],"🧸"],
+["Chiếu mây cho bé nằm (mùa hè)","1 cái",["9V3bWo25kK"],"🌾"],
+["Tấm lót chống thấm Polyeste dùng thay tã bỉm","2 cái",["W8moBHTVs"],"🧷"],
+["Tấm lót chống thấm cho con nằm","2 cái",["9zzs7gg67D"],"🛡️"]]},
+{g:"Đồ tắm bé",c:5,items:[
+["Sữa tắm Celtaphil","1 chai",["3VmPBixvIv"],"🧴"],
+["Nước tắm thảo dược cho bé sơ sinh","1 chai",["7pvOHXN5Pc"],"🌿"],
+["Chậu phi thuyền tắm bé","1 cái",["4qHmidjy4a"],"🚀"],
+["Chậu tròn tắm tráng size to","1 cái",["3B9YjijAgr"],"🛁"],
+["Chậu rửa mặt","1 cái",["9zzssLLjcy"],"🪣"],
+["Ghế tắm bé sơ sinh","1 cái",["40ifjLUdcs"],"🪑"],
+["Ghế ngồi tắm bé","1 cái",["1CWy3i72Q"],"💺"]]},
+{g:"Đồ vệ sinh bé",c:6,items:[
+["Kem hăm Bepanthen - Ngừa hăm","",["6VQ0l8BbTZ"],"🧴"],
+["Kem hăm Bepanthen - Trị hăm","",["9AQlw2rQK3"],"💊"],
+["Kem dưỡng ẩm da cho bé","1 tuýp",["3g5pJhDYYR"],"🌸"],
+["Dầu massage cho bé","1 chai",["6L6aUhNnw4"],"💆"],
+["Sáp giữ ấm (dùng khi bé sinh mùa đông)","1 hộp",["1qeB8XNBqk"],"🧈"],
+["Nước muối sinh lý cho bé","1 hộp",["5LE3IaG3Tk"],"💧"],
+["Vitamin D3K2","1 lọ",["907LfIcAcL"],"☀️"],
+["Bấm móng tay cho bé","1 bộ",["60Tk6RjCIo"],"✂️"],
+["Gạc rơ lưỡi","1 hộp",["7VIXtFhqMT"],"👅"],
+["Tăm bông","5 hộp",["4LLVMd849P"],"🪥"],
+["Bình xịt khuẩn","1 chai",["4fyMWsOcQq"],"🫧"],
+["Nước giặt cho bé","1 can/túi",["9fMgju5XcG"],"🧺"]]},
+{g:"Tã bỉm",c:7,items:[
+["Bỉm size Newborn","2 bịch",["2VtrnA7Vyl"],"🩲"],
+["Khăn ướt","10-12 gói",["907LVUX3Uu"],"💦"],
+["Khăn khô đa năng","3-5 bịch",["80EoJXzcUb"],"🧻"],
+["Dung dịch thay tã bỉm cho bé sơ sinh","1 chai",["1BOULKzPpD"],"🧴"]]},
+{g:"Đồ linh tinh",c:8,items:[
+["Túi tỏi","1 túi",["7pvO8vORgO"],"🧄"],
+["Kệ để đồ em bé","1 cái",["1qeBCNSaVh"],"🗄️"],
+["Tủ đựng quần áo cho bé","1 cái",["80EoTPCSZ8"],"🚪"],
+["Móc treo quần áo","30 cái",["4VewKPq7GL"],"🪝"],
+["Móc kẹp đồ","3 cái",["6L6aVtBVks"],"📎"],
+["Túi đựng đồ bỉm sữa (dùng khi đưa con đi tiêm)","1 cái",["1LhuYqQI8a"],"👜"],
+["Thẻ chơi đen trắng","1 bộ",["2qWhZuQzc2"],"🃏"]]}
 ];
 var TOTAL=0, store={}, active='all', query='';
 DATA.forEach(function(g){g.items.forEach(function(it,i){it.id=g.g+'|'+it[0];TOTAL++;});});
@@ -210,7 +228,7 @@ function render(){
       }).join('');
       var id='c'+g.c+'_'+idx;
       rows+='<div class="item'+(store[it.id]?' done':'')+'"><input type="checkbox" id="'+id+'" data-k="'+esc(it.id)+'"'+(store[it.id]?' checked':'')+' aria-label="Đã mua: '+esc(it[0])+'">'
-        +'<label for="'+id+'"><div class="name">'+esc(it[0])+'</div>'+(it[1]?'<div class="qty">Số lượng: '+esc(it[1])+'</div>':'<div class="qty">Chưa ghi số lượng</div>')+'</label>'
+        +'<label for="'+id+'"><div class="name"><span class="em">'+it[3]+'</span> '+esc(it[0])+'</div>'+(it[1]?'<div class="qty">Số lượng: '+esc(it[1])+'</div>':'<div class="qty">Chưa ghi số lượng</div>')+'</label>'
         +'<div class="links">'+links+'</div></div>';
     });
     if(!rows)return;
