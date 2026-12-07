@@ -10,6 +10,7 @@
 <style>
 /* Layout: sticky header with progress, filter chips, then one card per nhóm with rows of item + qty + Shopee buttons */
 :root{
+  --hero1:#e3f1ec; --hero2:#fde9ee;
   --bg:#f6f8f7; --surface:#ffffff; --ink:#1f2d2b; --muted:#5f716e; --line:#dfe7e5;
   --accent:#2e6b63; --accent-ink:#ffffff; --shopee:#ee4d2d;
   --g1:#fde6ee; --g1i:#a3365b;
@@ -23,7 +24,7 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    color-scheme:dark;
+    color-scheme:dark; --hero1:#1a3a35; --hero2:#3a2430;
     --bg:#121a19; --surface:#1b2625; --ink:#e8f0ee; --muted:#9fb3af; --line:#2d3b39;
     --accent:#6fc4b6; --accent-ink:#0f1b19;
     --g1:#4a2433; --g1i:#ffb3cb; --g2:#1f3350; --g2i:#a8cdff; --g3:#4a3d14; --g3i:#ffe08a;
@@ -31,7 +32,7 @@
   }
 }
 :root[data-theme="dark"]{
-  color-scheme:dark;
+  color-scheme:dark; --hero1:#1a3a35; --hero2:#3a2430;
   --bg:#121a19; --surface:#1b2625; --ink:#e8f0ee; --muted:#9fb3af; --line:#2d3b39;
   --accent:#6fc4b6; --accent-ink:#0f1b19;
   --g1:#4a2433; --g1i:#ffb3cb; --g2:#1f3350; --g2i:#a8cdff; --g3:#4a3d14; --g3i:#ffe08a;
@@ -41,9 +42,15 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px 64px}
-header{padding:32px 0 16px}
-h1{font-family:var(--display);font-size:clamp(28px,6vw,40px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
-.sub{color:var(--muted);margin:0}
+.hero{margin:0 -16px;padding:40px 16px 28px;background:linear-gradient(160deg,var(--hero1),var(--hero2));border-radius:0 0 28px 28px}
+.eyebrow{margin:0 0 8px;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-size:clamp(30px,7vw,46px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+.sub{color:var(--muted);margin:0;max-width:60ch}
+.facts{list-style:none;margin:20px 0 0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:14px}
+.facts b{font-family:var(--display);font-size:20px;margin-right:4px}
+.foot{margin-top:40px;padding:20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+.foot strong{display:block;color:var(--ink);font-family:var(--display);font-size:18px;margin-bottom:4px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
 .progress{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .track{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
@@ -77,9 +84,15 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <h1>List đồ sơ sinh cho bé</h1>
-    <p class="sub">67 món chia theo nhóm. Bấm nút Shopee để mở sản phẩm, tích ô vuông khi đã mua.</p>
+  <header class="hero">
+    <p class="eyebrow">Kênh Mẹ Bầu dạy yoga</p>
+    <h1>Danh sách đồ sơ sinh cho bé</h1>
+    <p class="sub">67 món mẹ nên chuẩn bị trước khi bé chào đời, chia thành 6 nhóm để mẹ dễ mua sắm từng đợt. Bấm nút cam để mở thẳng sản phẩm trên Shopee, tích ô vuông khi mẹ đã mua xong.</p>
+    <ul class="facts">
+      <li><b>6</b> nhóm đồ</li>
+      <li><b>67</b> món</li>
+      <li><b>1 chạm</b> mở Shopee</li>
+    </ul>
   </header>
   <div class="bar">
     <div class="progress"><div class="track" role="progressbar" aria-label="Tiến độ đã mua" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pb"><div class="fill" id="fill"></div></div><div class="count" id="count">0/67 đã mua</div></div>
@@ -90,6 +103,7 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
   </div>
   <main id="list"></main>
   <div class="empty" id="empty" hidden>Không có sản phẩm nào khớp.</div>
+  <footer class="foot"><strong>Chúc mẹ vượt cạn mạnh khỏe, bé chào đời bình an</strong>Danh sách do kênh Mẹ Bầu dạy yoga tổng hợp để mẹ tham khảo. Mẹ có thể bớt hoặc thêm món tùy nhu cầu của gia đình. Dấu tích đã mua chỉ lưu trên thiết bị mẹ đang dùng.</footer>
 </div>
 <script>
 var S='https://s.shopee.vn/';
