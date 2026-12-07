@@ -21,6 +21,8 @@
   --g6:#d8f4a0; --g6i:#4b9400;
   --g7:#ead4c0; --g7i:#8a5530;
   --g8:#c2f0ec; --g8i:#0a8f89;
+  --g7:#ead4c0; --g7i:#8a5530;
+  --g8:#c2f0ec; --g8i:#0a8f89;
   --display:'Baloo 2','Be Vietnam Pro',system-ui,sans-serif;
   --body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
@@ -37,6 +39,8 @@
     --g6:#2d5017; --g6i:#bbd69e;
     --g7:#453829; --g7i:#d3beb0;
     --g8:#154e4b; --g8i:#a2d4d2;
+    --g7:#453829; --g7i:#d3beb0;
+    --g8:#154e4b; --g8i:#a2d4d2;
   }
 }
 :root[data-theme="dark"]{
@@ -49,6 +53,8 @@
     --g4:#574417; --g4i:#e4cb9e;
     --g5:#663b17; --g5i:#f3c19e;
     --g6:#2d5017; --g6i:#bbd69e;
+    --g7:#453829; --g7i:#d3beb0;
+    --g8:#154e4b; --g8i:#a2d4d2;
     --g7:#453829; --g7i:#d3beb0;
     --g8:#154e4b; --g8i:#a2d4d2;
 }
@@ -124,7 +130,7 @@ section.grp{margin-top:24px;background:var(--surface);border:1px solid var(--lin
 var S='https://s.shopee.vn/';
 var DATA=[
 {g:"Sữa",c:1,items:[
-["Sữa công thức (lon nhỏ/sữa thanh)","",["gSDo12o9W","60Tjxmytnf"],"🥛"],
+["Sữa công thức (lon nhỏ/sữa thanh)","1 lon/5 thanh",["gSDo12o9W","60Tjxmytnf"],"🥛"],
 ["Thìa đút sữa báo nóng","1 cái",["7pvO9ChycR"],"🥄"],
 ["Bình sữa","2 cái",["8pnvLA1XBR","qldoUQiJC"],"🍼"],
 ["Bình trữ sữa","2-3 cái",["4B25mehBlF"],"🫙"],
@@ -139,11 +145,11 @@ var DATA=[
 ["Khay úp bình sữa","1 bộ",["3g5pDHXk6k"],"🍽️"]]},
 {g:"Máy móc",c:2,items:[
 ["Máy hút sữa","1 máy",["1gKkoMArfX"],"🤱"],
-["Ấm đun nước pha sữa","1",["8fUVFzuwk9"],"☕"],
-["Máy hâm sữa","1",["2Vtrul2neh"],"♨️"],
-["Máy tiệt trùng","1",["4B25tugyAc"],"🧼"],
-["Máy rửa bình sữa","1",["40ifhkqxgA"],"🫧"],
-["Máy làm ấm khăn ướt","1",["4qHmhTa8sC"],"🧻"],
+["Ấm đun nước pha sữa","1 máy",["8fUVFzuwk9"],"☕"],
+["Máy hâm sữa","1 máy",["2Vtrul2neh"],"♨️"],
+["Máy tiệt trùng","1 máy",["4B25tugyAc"],"🧼"],
+["Máy rửa bình sữa","1 máy",["40ifhkqxgA"],"🫧"],
+["Máy làm ấm khăn ướt","1 máy",["4qHmhTa8sC"],"🧻"],
 ["Máy hút mũi","1 cái",["40ifjmFC71"],"👃"],
 ["Nhiệt kế ẩm (đo nhiệt độ phòng)","1 cái",["2LaRnqQySv"],"💧"],
 ["Nhiệt kế điện tử cho bé","1 cái",["3VmP7io6py"],"🌡️"],
@@ -163,7 +169,6 @@ var DATA=[
 ["Gối chống trào","1 cái",["8AYEhKxM9c"],"😴"],
 ["Chăn cho bé","2 cái (1 dày 1 mỏng)",["1LhuOfqXCl","6fjQkYOuxt"],"🧸"],
 ["Chiếu mây cho bé nằm (mùa hè)","1 cái",["9V3bWo25kK"],"🌾"],
-["Tấm lót chống thấm Polyeste dùng thay tã bỉm","2 cái",["W8moBHTVs"],"🧷"],
 ["Tấm lót chống thấm cho con nằm","2 cái",["9zzs7gg67D"],"🛡️"]]},
 {g:"Đồ tắm bé",c:5,items:[
 ["Sữa tắm Celtaphil","1 chai",["3VmPBixvIv"],"🧴"],
@@ -173,7 +178,7 @@ var DATA=[
 ["Chậu rửa mặt","1 cái",["9zzssLLjcy"],"🪣"],
 ["Ghế tắm bé sơ sinh","1 cái",["40ifjLUdcs"],"🪑"],
 ["Ghế ngồi tắm bé","1 cái",["1CWy3i72Q"],"💺"]]},
-{g:"Đồ vệ sinh bé",c:6,items:[
+{g:"Đồ vệ sinh - chăm sóc bé",c:6,items:[
 ["Kem hăm Bepanthen - Ngừa hăm","",["6VQ0l8BbTZ"],"🧴"],
 ["Kem hăm Bepanthen - Trị hăm","",["9AQlw2rQK3"],"💊"],
 ["Kem dưỡng ẩm da cho bé","1 tuýp",["3g5pJhDYYR"],"🌸"],
@@ -188,6 +193,7 @@ var DATA=[
 ["Nước giặt cho bé","1 can/túi",["9fMgju5XcG"],"🧺"]]},
 {g:"Tã bỉm",c:7,items:[
 ["Bỉm size Newborn","2 bịch",["2VtrnA7Vyl"],"🩲"],
+["Tấm lót thay bỉm","1 bịch/hộp",["W8moBHTVs"],"🧷"],
 ["Khăn ướt","10-12 gói",["907LVUX3Uu"],"💦"],
 ["Khăn khô đa năng","3-5 bịch",["80EoJXzcUb"],"🧻"],
 ["Dung dịch thay tã bỉm cho bé sơ sinh","1 chai",["1BOULKzPpD"],"🧴"]]},
